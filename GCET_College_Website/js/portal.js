@@ -11,6 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
     setText("studentRoll", student.roll);
     setText("studentBranch", student.branch);
     setText("studentSemester", student.semester);
+    if (student.email) setText("studentEmail", student.email);
+    if (student.mobile) setText("studentMobile", student.mobile);
     const welcome = document.getElementById("welcomeMessage");
     if (welcome) welcome.textContent = "Welcome, " + student.name + "!";
 

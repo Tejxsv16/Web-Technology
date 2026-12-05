@@ -42,3 +42,9 @@ footer{text-align:center;padding:25px;background:#111827;color:#e5e7eb;margin-to
 .back-top{position:fixed;right:18px;bottom:18px;background:var(--blue);color:white;border:0;border-radius:50px;padding:10px 15px;cursor:pointer}
 @media(max-width:700px){.header-top{align-items:flex-start}.logo-img{width:55px;height:55px}.small-button{font-size:12px}.menu-toggle{display:block}.main-nav{display:none}.main-nav.open{display:block}.main-nav ul{flex-direction:column}.hero{grid-template-columns:1fr}.hero img{height:220px}.form-grid,.student-details{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.marks-grid{grid-template-columns:1fr 1fr}.brand h1{font-size:18px}}
 @media(max-width:430px){.gallery-grid,.marks-grid{grid-template-columns:1fr}.button-row{flex-direction:column}.portal-heading{align-items:flex-start;flex-direction:column}}
+/* Extra account pages and registration assignment */
+button:disabled{opacity:.6;cursor:not-allowed}
+.choice-row{align-items:center;margin:8px 0}
+.choice-row input{width:auto}
+.hint a,.content-card a{color:var(--blue)}
+body.dark-mode .hint a,body.dark-mode .content-card a{color:#aebcff}
