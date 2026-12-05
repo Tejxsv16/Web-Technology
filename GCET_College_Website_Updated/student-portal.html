@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Portal - GCET Jammu</title><link rel="stylesheet" href="style.css"><script defer src="js/portal.js"></script></head><body><header class="site-header">
+      <div class="header-top">
+        <a href="index.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvGB3Zis8O01MXcvg_YMdwSM3hnyexH87D4pAazZvnjQ&s=10" alt="GCET College Logo" class="logo-img"></a>
+        <div class="brand"><h1>Govt. College of Engineering and Technology - Jammu</h1><p>Learning today, leading tomorrow</p></div>
+        <button type="button" id="themeToggle" class="small-button">Dark Mode</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">☰ Menu</button>
+      <nav id="mainNav" class="main-nav"><ul>
+        <li><a href="index.html">Home</a></li><li><a href="faculty.html">Faculty</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="admission.html">Admission</a></li>
+        <li><a href="students.html">Student Login</a></li>
+      </ul></nav>
+    </header><main><section class="content-card"><div class="portal-heading"><div><h2 id="welcomeMessage">Welcome to Student Portal</h2><p>Your student details are shown below.</p></div><button type="button" id="logoutBtn" class="secondary-button">Logout</button></div>
+<div class="student-details">
+<p><strong>Name:</strong> <span id="studentName"></span></p><p><strong>Roll Number:</strong> <span id="studentRoll"></span></p>
+<p><strong>Branch:</strong> <span id="studentBranch"></span></p><p><strong>Semester:</strong> <span id="studentSemester"></span></p></div></section>
+<section class="content-card"><h2>Student Marks Calculator</h2><p>Enter marks from 0 to 100 for five subjects.</p>
+<div class="marks-grid">
+<div class="form-group"><label for="mark1">Mathematics</label><input type="number" id="mark1" min="0" max="100"></div>
+<div class="form-group"><label for="mark2">Programming</label><input type="number" id="mark2" min="0" max="100"></div>
+<div class="form-group"><label for="mark3">Web Technology</label><input type="number" id="mark3" min="0" max="100"></div>
+<div class="form-group"><label for="mark4">Physics</label><input type="number" id="mark4" min="0" max="100"></div>
+<div class="form-group"><label for="mark5">English</label><input type="number" id="mark5" min="0" max="100"></div></div>
+<button type="button" id="calculateBtn" class="action-button">Calculate Result</button><div id="resultMessage" class="message" aria-live="polite"></div></section>
+<section class="content-card"><h2>Storage Demonstration</h2><p>Login details are stored in <strong>sessionStorage</strong> for this browser tab session. Your Light/Dark Mode choice is stored in <strong>localStorage</strong> and remains saved for later visits.</p></section></main><footer><p>© 2026 Govt. College of Engineering and Technology - Jammu. All Rights Reserved.</p>
+    <p>Contact: info@GCETJammu.edu | Address: Chack Balwal, Jammu</p><p id="dateTime"></p></footer>
+    <button type="button" id="backToTop" class="back-top">↑ Top</button><script src="js/script.js"></script></body></html>
